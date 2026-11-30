@@ -30,7 +30,7 @@ tracing-subscriber = { version = "0.3", features = ["env-filter"] }
 trash = "5.4"
 
 [target.'cfg(windows)'.dependencies]
-winreg = "0.55"
+winreg = "0.56"
 
 # Optional HTTP mode: `cargo build --features http`, run `--http [PORT]`.
 # Loopback-only Streamable HTTP; stdio stays the default transport.
